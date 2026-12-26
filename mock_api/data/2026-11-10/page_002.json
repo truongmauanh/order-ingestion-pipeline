@@ -1,0 +1,143 @@
+{
+  "request_id": "req-20261111-0002",
+  "page": 2,
+  "page_size": 5,
+  "has_more": true,
+  "fetched_at": "2026-11-11T01:00:03+07:00",
+  "data": {
+    "orders": [
+      {
+        "order_id": "ORD-1005",
+        "status": "SUCCESS",
+        "customer": {
+          "id": "C01",
+          "name": "Nguyen Van An",
+          "email": "an.nguyen@gmail.com"
+        },
+        "shipping": {
+          "fee": 30000,
+          "address": {
+            "city": "ha noi"
+          }
+        },
+        "items": [
+          {
+            "sku": "SP05",
+            "name": "Mu luoi trai",
+            "qty": 3,
+            "price": 80000
+          }
+        ],
+        "payment": {
+          "method": "BANK",
+          "amount": 240000
+        },
+        "created_at": "2026-11-10T11:00:00+07:00",
+        "updated_at": "2026-11-10T11:00:00+07:00"
+      },
+      {
+        "order_id": "ORD-1006",
+        "status": " Success ",
+        "customer": {
+          "id": "C05",
+          "name": "  hoang van em",
+          "email": "EM.HOANG@gmail.com"
+        },
+        "shipping": {
+          "fee": 30000
+        },
+        "items": [
+          {
+            "sku": "SP02",
+            "name": "Quan jean",
+            "qty": 1,
+            "price": 450000
+          }
+        ],
+        "payment": {
+          "method": "COD",
+          "amount": "450000"
+        },
+        "created_at": "2026-11-10T12:30:00+07:00",
+        "updated_at": "2026-11-10T12:30:00+07:00"
+      },
+      {
+        "order_id": "ORD-1007",
+        "status": "SUCCESS",
+        "customer": {
+          "id": "C06",
+          "name": "Vo Thi Phuong",
+          "email": "phuong.vo@gmail.com"
+        },
+        "shipping": {
+          "fee": 30000,
+          "address": {
+            "city": "Da Nang "
+          }
+        },
+        "items": [],
+        "payment": null,
+        "created_at": "2026-11-10T13:00:00+07:00",
+        "updated_at": "2026-11-10T13:00:00+07:00"
+      },
+      {
+        "order_id": "ord-1008 ",
+        "status": "SUCCESS",
+        "customer": {
+          "id": "C02",
+          "name": "tran thi binh",
+          "email": "binh.tran@yahoo.com"
+        },
+        "shipping": {
+          "fee": 30000,
+          "address": {
+            "city": "Ho Chi Minh"
+          }
+        },
+        "items": [
+          {
+            "sku": "SP06",
+            "name": "Balo",
+            "qty": 2,
+            "price": 120000
+          }
+        ],
+        "payment": {
+          "method": "CARD",
+          "amount": 240000
+        },
+        "created_at": "2026-11-10T13:15:00+07:00",
+        "updated_at": "2026-11-10T13:15:00+07:00"
+      },
+      {
+        "order_id": "ORD-1009",
+        "status": "CANCELLED",
+        "customer": {
+          "id": "C07",
+          "name": "Dang Van Giang",
+          "email": "giang.dang@gmail.com"
+        },
+        "shipping": {
+          "fee": 30000,
+          "address": {
+            "city": "Can Tho"
+          }
+        },
+        "items": [
+          {
+            "sku": "SP03",
+            "name": "Giay the thao",
+            "qty": 1,
+            "price": 200000
+          }
+        ],
+        "payment": {
+          "method": "COD",
+          "amount": 200000
+        },
+        "created_at": "2026-11-10T13:50:00+07:00",
+        "updated_at": "2026-11-10T13:50:00+07:00"
+      }
+    ]
+  }
+}
